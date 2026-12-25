@@ -1,0 +1,5 @@
+# Normalize line endings (Godot default)
+* text=auto eol=lf
+*.png binary
+*.glb binary
+

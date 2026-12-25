@@ -1,0 +1,8 @@
+{
+  "outfits": [
+    { "id": "racewear",        "name": "G1 Racewear",     "bonus": { "POW": 4, "TEC": 4, "STM": 4, "SPD": 4 } },
+    { "id": "tracksuit",       "name": "School Tracksuit", "bonus": { "STM": 8, "SPD": 6 } },
+    { "id": "school_swimsuit", "name": "School Swimsuit",  "bonus": { "SPD": 6, "TEC": 6 } },
+    { "id": "g1_swimsuit",     "name": "G1 Swimsuit",      "bonus": { "POW": 8, "TEC": 6 } }
+  ]
+}

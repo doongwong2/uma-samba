@@ -1,0 +1,10 @@
+# Godot cache / editor state
+/.godot/
+*.tmp
+
+# Exports
+/export/
+/build/
+
+# Extracted character models — LOCAL ONLY, never commit game assets
+/models/
